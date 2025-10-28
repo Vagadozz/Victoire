@@ -1,0 +1,640 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="fr">
+  <siteinfo>
+    <sitename>WikiVictoire</sitename>
+    <dbname>wikivictoirewiki</dbname>
+    <base>https://wikivictoire.miraheze.org/wiki/Accueil</base>
+    <generator>MediaWiki 1.44.2</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Média</namespace>
+      <namespace key="-1" case="first-letter">Spécial</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Discussion</namespace>
+      <namespace key="2" case="first-letter">Utilisateur</namespace>
+      <namespace key="3" case="first-letter">Discussion utilisateur</namespace>
+      <namespace key="4" case="first-letter">Project</namespace>
+      <namespace key="5" case="first-letter">Discussion Project</namespace>
+      <namespace key="6" case="first-letter">Fichier</namespace>
+      <namespace key="7" case="first-letter">Discussion fichier</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Discussion MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Modèle</namespace>
+      <namespace key="11" case="first-letter">Discussion modèle</namespace>
+      <namespace key="12" case="first-letter">Aide</namespace>
+      <namespace key="13" case="first-letter">Discussion aide</namespace>
+      <namespace key="14" case="first-letter">Catégorie</namespace>
+      <namespace key="15" case="first-letter">Discussion catégorie</namespace>
+      <namespace key="828" case="first-letter">Module</namespace>
+      <namespace key="829" case="first-letter">Discussion module</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Abbaye de Saint-Lys</title>
+    <ns>0</ns>
+    <id>13</id>
+    <revision>
+      <id>165</id>
+      <parentid>95</parentid>
+      <timestamp>2025-10-27T17:05:50Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>165</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3840" sha1="2yj1wcxigt92mhfkkkbpdgy318c8l7d" xml:space="preserve">[[Fichier:AbbayedeSaintLys.png|alt=Photo de l'Abbaye de Saint Lys|vignette|Photo de l'Abbaye de Saint Lys, 2025]]
+L’'''abbaye de Saint-Lys''' est un ancien monastère bénédictin fondé en 1338 sur la côte sud de l’[[Île de Sainte-Victoire]] dans l'[[archipel de Victoire]], trois ans après l’arrivée des premiers colons français.  Elle est considérée comme l’un des tout premiers établissements religieux de l’archipel, et un des piliers de l’évangélisation, de l’alphabétisation et de l’administration coloniale au début de l’ère française.
+
+== Fondation ==
+L’abbaye fut érigée à l’initiative de l’[https://fr.wikipedia.org/wiki/Ordre_de_Saint-Beno%C3%AEt#:~:text=L'ordre%20de%20Saint%2DBeno%C3%AEt,%C2%AB%20prie%20et%20travaille%20%C2%BB). Ordre de Saint-Benoît], à la demande expresse de l’administrateur colonial [[Guy Despannot]], qui voyait dans l’Église un outil de stabilisation morale et politique.  Les moines venus de l’[https://fr.wikipedia.org/wiki/Abbaye_de_Marmoutier_de_Tours abbaye de Marmoutier] (près de Tours) débarquèrent à [[Port-Marie]] à la fin de l’année 1337, et choisirent un plateau surélevé pour y établir leur communauté.  La construction, modeste au départ, s’étendit rapidement entre 1338 et 1390.
+
+== Rôle dans la colonie ==
+Durant la période coloniale, l’abbaye joua plusieurs rôles essentiels :
+
+* Lieu de culte principal de l'archipel.
+* Centre scripturaire : les moines y copièrent manuscrits liturgiques, annales de colonie et premiers cartulaires territoriaux.
+* Hospice et dispensaire : on y prodiguait des soins élémentaires aux malades et blessés.
+* École pour les enfants des colons, futurs clercs ou notaires royaux.
+
+== Architecture ==
+L’ensemble monastique est bâti en pierre calcaire locale et adopte un style gothique sobre, influencé par les abbayes du [https://fr.wikipedia.org/wiki/Poitou Poitou] et de l’[https://fr.wikipedia.org/wiki/Anjou Anjou].  Les principaux bâtiments incluent :
+
+* Une église abbatiale à nef unique.
+* Un cloître carré, entouré de salles capitulaires, réfectoire et dortoirs.
+* Une bibliothèque monastique.
+* Une tour d’observation, ajoutée au XVe siècle pour surveiller l’estuaire.
+
+Une partie du domaine est entourée de murs de soutènement, encore visibles aujourd’hui.
+
+== Influence religieuse et politique ==
+L’abbé de Saint-Lys était un personnage influent : il exerçait une autorité morale considérable sur les populations.  L’abbaye possédait de vastes terres agricoles, louées à des colons, ce qui en faisait également un acteur économique majeur.
+
+Avec la centralisation progressive du pouvoir laïc au XVI&lt;sup&gt;e&lt;/sup&gt; siècle, son influence déclina, mais elle conserva son rôle religieux jusqu’à la [[Révolution Victoroise]].
+
+== Déclin et réaffectation ==
+
+En 1793, lors de l’abolition des privilèges ecclésiastiques par la [[République de Victoire]], l’abbaye fut nationalisée.  Les moines furent expulsés et les bâtiments vendus comme biens nationaux. Une partie des lieux fut réutilisée comme garnison militaire, puis école laïque au XIX&lt;sup&gt;e&lt;/sup&gt; siècle.  Aujourd’hui, l’ancienne abbaye est en grande partie restaurée et classée comme monument historique du patrimoine victorien.  Elle abrite un musée de la spiritualité coloniale et accueille régulièrement des concerts, retraites et expositions.
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt; 
+&lt;/div&gt;</text>
+      <sha1>2yj1wcxigt92mhfkkkbpdgy318c8l7d</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Accueil</title>
+    <ns>0</ns>
+    <id>1</id>
+    <revision>
+      <id>188</id>
+      <parentid>187</parentid>
+      <timestamp>2025-10-28T07:08:21Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>188</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3399" sha1="1w8vitr7e7xvgnfi3433wz3yrfzmadn" xml:space="preserve">== Bienvenue sur le WikiVictoire ==
+''L’encyclopédie collaborative de l’archipel imaginaire de Victoire''
+
+=== Présentation ===
+
+Ce wiki a pour but de concevoir, documenter et enrichir un univers fictif centré sur l’[[Archipel de Victoire|'''Archipel de Victoire''']], une création originale située dans le [https://fr.wikipedia.org/wiki/Golfe_de_Gascogne golfe de Gascogne], entre la [https://fr.wikipedia.org/wiki/Bretagne Bretagne] et l’[https://fr.wikipedia.org/wiki/Espagne Espagne]. Pensée comme une œuvre collaborative et évolutive, cette encyclopédie virtuelle a vocation à regrouper toutes les connaissances géographiques, historiques, culturelles, mythologiques et sociales liées à cet archipel imaginaire.
+
+=== L’archipel de Victoire ===
+
+L’île principale, [[Île de Sainte-Victoire|Sainte-Victoire]], se distingue par sa diversité naturelle et son équilibre fragile entre civilisation et nature sauvage. Ses falaises abruptes, ses plages de sable clair, ses forêts profondes et ses villages côtiers colorés en font un cadre unique, où la vie humaine cohabite avec une faune et une flore foisonnantes. Les contributeurs du wiki y trouveront matière à explorer la géographie, le climat, la culture, les langues, les coutumes et les légendes de ce territoire fictif.
+
+=== Les origines historiques ===
+
+Au cœur de ce projet se trouve également la reconstitution historique de la colonisation de Victoire. Selon les chroniques imaginaires, en 1335, le pape [https://fr.wikipedia.org/wiki/Beno%C3%AEt_XII Benoît XII] aurait adressé une [[Missive du pape|missive]] au roi de France [https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois Philippe VI], l’exhortant à coloniser un archipel dans l’Atlantique. L’expédition envoyée cette même année comptait 500 colons, dont 50 soldats, et avait pour mission d’établir le premier comptoir permanent : Port-Marie.  
+Cette étape marque le début de l’ère de Victoire, une période fondatrice où s’entremêlent ambitions royales, croyances religieuses et survie dans un environnement inconnu.
+
+=== Un atlas vivant ===
+
+Ce wiki a pour ambition de devenir un véritable atlas vivant de l’archipel, un espace où se mêlent fiction historique, géopolitique imaginaire et univers poétique. Chaque page, chaque contribution contribuera à bâtir la cohérence d’un monde entier : ses peuples, ses dynasties, ses conflits, ses explorations et son évolution à travers les âges.
+
+=== Objectif du projet ===
+L’objectif ultime de ce projet est de faire de Victoire un monde crédible et immersif, capable d’accueillir aussi bien des récits, des jeux de rôle, des projets artistiques que des développements narratifs collectifs.  
+
+En somme, ce wiki se veut le cœur battant de l’archipel de Victoire, un lieu où l’imagination et la rigueur documentaire se rencontrent pour donner vie à une île que l’histoire aurait pu oublier…  
+mais que nous allons, ensemble, redécouvrir.
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt; 
+&lt;/div&gt;</text>
+      <sha1>1w8vitr7e7xvgnfi3433wz3yrfzmadn</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Colonie de Victoire</title>
+    <ns>0</ns>
+    <id>9</id>
+    <revision>
+      <id>180</id>
+      <parentid>179</parentid>
+      <timestamp>2025-10-28T06:52:32Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>180</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5282" sha1="3rfog2t880vmls66hqocg5sthbo8a05" xml:space="preserve">La '''colonie de Victoire''' désigne la période durant laquelle l’[[archipel de Victoire]] fut placé sous administration du [https://fr.wikipedia.org/wiki/Royaume_de_France royaume de France], à la suite de l’[[Colonisation de Victoire|expédition]] ordonnée par le roi [https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois Philippe VI de Valois] en 1335 pour coloniser l'archipel.  Cette ère marque le début du contact durable entre l’[https://fr.wikipedia.org/wiki/Europe Europe] médiévale et les territoires atlantiques de Victoire, entraînant de profondes transformations politiques, religieuses et culturelles.
+
+== Fondation ==
+L’initiative coloniale provient d’une [[missive du pape]] [https://fr.wikipedia.org/wiki/Beno%C3%AEt_XII Benoît XII], exhortant la monarchie française à coloniser un archipel dans le [https://fr.wikipedia.org/wiki/Golfe_de_Gascogne golfe de Gascogne].  Une expédition composée d’environ cinq cents colons et cinquante soldats, sous la direction du capitaine [[Guillaume de Montciel]], quitta le port de [https://fr.wikipedia.org/wiki/La_Rochelle La Rochelle] au printemps 1335.  Le navire amiral, La Sainte-Marie, accosta sur la côte orientale de l’île principale, où fut établi le premier comptoir permanent : [[Port-Marie]].
+
+== Administration coloniale ==
+[[Fichier:ColonieVictoire.png|alt=Carte de la Colonie de Victoire|vignette|292x292px|Carte de la Colonie de Victoire en 1340]]
+L’administration de la colonie fut confiée à un représentant direct de la couronne, portant le titre d’Administrateur colonial de Victoire.  Le premier à occuper cette fonction fut [[Guy Despannot]], nommé par décret royal.  Son rôle consistait à organiser la défense du comptoir, assurer la survie des colons et imposer l’autorité du roi sur les populations locales et les nouvelles terres.  L’administration coloniale s’établit selon un modèle féodal simplifié, où les colons recevaient des concessions de terres en échange d’un serment de loyauté au souverain et à l’Église.
+
+== Organisation politique et sociale ==
+Le territoire fut divisé en plusieurs districts dont Port-Marie, centre administratif et économique. La société coloniale reposait sur un système hiérarchique strict :  les officiers et nobles métropolitains dominaient les colons civils.  L’Église jouait un rôle majeur dans la vie publique, encadrant à la fois l’éducation et la justice morale.
+
+== Économie ==
+Les premières décennies furent marquées par une économie de survie : pêche, chasse, et culture de subsistance.  Rapidement, la colonie développa un commerce d’exportation vers la métropole : bois durs, fourrures, plantes médicinales et sel marin.  Les ports de Port-Marie et de [[Saint-Lys]] devinrent des escales importantes pour les navires reliant la France, le nord de l’Espagne et les possessions atlantiques émergentes.
+
+== Relations avec la métropole ==
+Bien que dépendante du royaume de France, la colonie de Victoire bénéficia d’une relative autonomie en raison de son isolement géographique.  Les communications avec le continent étaient rares et soumises aux aléas des tempêtes atlantiques.  Guy Despannot et ses successeurs, durent souvent agir sans directives directes, adaptant la politique coloniale aux réalités locales.
+
+== Transition ==
+À mesure que la colonie gagnait en stabilité, les liens directs avec la Couronne française commencèrent à s’assouplir. L’éloignement géographique, les besoins croissants d’autonomie locale et les ambitions des élites installées sur l’archipel encouragèrent une réorganisation du pouvoir. En 1352, le roi de France [https://fr.wikipedia.org/wiki/Jean_II_le_Bon Jean II le Bon] décida de récompenser le chevalier [[Jean Gosselin]], vétéran de la [https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans guerre de Cent Ans], en érigeant l’archipel en fief héréditaire.
+
+Par lettres patentes, la colonie fut transformée en comté, donnant naissance au [[Comté de Victoire]], avec Jean Gosselin comme premier comte. Cette transition marqua la fin de l’administration coloniale directe et le début d’une ère féodale, où le pouvoir politique, militaire et judiciaire fut centralisé dans les mains d’une dynastie nobiliaire locale, tout en restant formellement soumise à la souveraineté du roi de France.
+
+== Héritage ==
+L’époque coloniale a profondément marqué la culture et les institutions de Victoire.  La langue, la religion, le droit et une partie de l’architecture en sont directement hérités.  L’image du premier administrateur colonial, Guy Despannot, demeure aujourd’hui controversée : symbole de l’ordre et du progrès pour certains, figure d’autoritarisme pour d’autres.  Cette période demeure essentielle pour comprendre la genèse de l'archipel de Victoire
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt; 
+&lt;/div&gt;</text>
+      <sha1>3rfog2t880vmls66hqocg5sthbo8a05</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Colonisation de Victoire</title>
+    <ns>0</ns>
+    <id>17</id>
+    <revision>
+      <id>176</id>
+      <parentid>175</parentid>
+      <timestamp>2025-10-28T06:49:26Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <comment>/* Essor et Abbaye (1342–1348) */</comment>
+      <origin>176</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3762" sha1="7at259hmbh9rz0uq1tx45hnh35r3hn9" xml:space="preserve">La '''colonisation de Victoire''' désigne la campagne militaire, religieuse et administrative menée en 1335 par la Couronne de France, sous le règne de [https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois Philippe VI de Valois], dans le but d’établir la domination royale sur le territoire de Victoire.
+
+Cette opération, dirigée militairement par [[Guillaume de Monciel]] et administrée par [[Guy Despannot]], marque le début de la Domination royale et de la transformation du pays victorien en province du royaume.
+
+== Contexte ==
+Au début du XIVᵉ siècle, la France cherche à consolider son autorité sur ses marges occidentales.
+
+Le territoire de Victoire, situé entre mer et collines, demeure alors fragmenté : des seigneuries isolées, des abbayes autonomes et une population de marins et de moines échappent au contrôle royal.
+
+Les chroniques de l’époque évoquent ''« un pays de fer et de prière, oublié des rois mais convoité des saints »''.
+
+Le roi Philippe VI, tout juste couronné, souhaite affirmer son pouvoir en lançant une expédition d’ampleur. Soutenu par le clergé, il ordonne la colonisation de Victoire, après avoir reçu une [[missive du pape]] [https://fr.wikipedia.org/wiki/Beno%C3%AEt_XII Benoît XII], afin d’y établir un port royal, un siège ecclésiastique et une structure administrative stable.
+
+== Préparation de la campagne ==
+En 1334, la cour nomme Guillaume de Monciel, capitaine d’expérience issu de la noblesse d’Artois, à la tête de l’expédition militaire.
+
+À ses côtés, Guy Despannot, conseiller royal, est désigné comme administrateur colonial (Gouverneur du Roi en Victoire).
+
+Son rôle : organiser le recensement, la levée des impôts et la création d’une sénéchaussée conforme au droit français.
+
+La flotte royale, composée de douze navires, dont 500 hommes et femmes prêt à coloniser l'archipel, quitte La Rochelle au printemps 1335, bénie par l’archevêque de Saintonge.
+
+== Déroulement de la colonisation ==
+
+=== Arrivée et implantation (1335–1337) ===
+
+* Les navires accostent sur l'[[île de Sainte-Victoire]], sur la côte sud.
+* Guillaume de Monciel fait ériger un camp fortifié, qui deviendra le cœur de la future Cité de Victoire.
+* Guy Despannot installe son administration dans la tour de commandement.
+
+=== Pacification et réformes (1338–1342) ===
+
+* Les troupes royales étendent leur contrôle sur les vallées.
+* Despannot divise le territoire en bailliages, nomme des sergents du roi et fait bâtir des entrepôts près du port.
+* En 1338 à 1390, la fondation de l’Abbaye Saint-Lys consacre la réussite religieuse de la colonisation.
+
+=== Essor et Abbaye (1342–1348) ===
+Despannot ordonne la création d’un marché royal et d’un atelier monétaire mineur. Sous sa gouvernance, [[Sainte-Marie]] devient un centre maritime actif : la construction navale et le commerce du sel prospèrent.
+
+== Conséquences ==
+Politique : Victoire devient une province royale administrée directement par la Couronne.
+
+Religieuse : les abbayes locales sont intégrées au réseau de l’Église de France.
+
+Économique : le port royal de Sainte-Marie ouvre de nouvelles routes commerciales avec la côte atlantique.
+
+Culturelle : la langue et les coutumes du nord s’imposent, formant l’identité victoriennne et la langue Victoroise.
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt; 
+&lt;/div&gt;</text>
+      <sha1>7at259hmbh9rz0uq1tx45hnh35r3hn9</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Comté de Victoire</title>
+    <ns>0</ns>
+    <id>12</id>
+    <revision>
+      <id>154</id>
+      <parentid>116</parentid>
+      <timestamp>2025-10-27T13:01:38Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <comment>/* Gouvernement et structure féodale */</comment>
+      <origin>154</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3838" sha1="2onx50tzfee2zaxxagfecoc5gs2h462" xml:space="preserve">Le Comté de Victoire est une entité féodale créée le 21 juillet 1352 par le roi de France [https://fr.wikipedia.org/wiki/Jean_II_le_Bon Jean II le Bon], à partir de la [[Colonie de Victoire]] fondée en 1335.  Il constitue la première forme politique organisée de l’archipel, placé sous la suzeraineté du royaume de France mais administré localement par un comte.  La création du comté marque la transition entre la période d’administration coloniale directe et une ère de gouvernement nobiliaire autonome.
+
+== Contexte de création ==
+À l’origine, l’archipel de Victoire était une colonie administrée par l’administrateur colonial [[Guy Despannot]], nommé par [https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois Philippe VI de Valois].  Durant les deux décennies suivantes, la colonie connut une forte expansion : les ports de [[Port-Marie]] et de [[Saint-Lys]] furent consolidés, et plusieurs villages agricoles s’établirent dans les plaines.  Cependant, les difficultés économiques, la distance avec la métropole et le besoin de stabilité conduisirent la Couronne à confier le territoire à un noble de confiance, afin d’en assurer la défense et le développement.
+
+== Fondation du Comté ==
+[[Fichier:ComteVictoire.png|alt=Carte du Comté de Victoire en 1352|vignette|248x248px|Carte du Comté de Victoire en 1352]]
+Le 21 juillet 1352, par lettres patentes signées à Paris, le roi Jean II le Bon érige officiellement l’archipel de Victoire en comté héréditaire.  Le titre de comte de Victoire est attribué à [[Jean Gosselin]], chevalier de la noblesse française, ancien capitaine ayant servi avec distinction durant la [https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans Guerre de Cent Ans].  En récompense de sa bravoure et de sa loyauté envers la Couronne, il reçoit les terres de Victoire à titre de fief, avec obligation d’y maintenir la paix, la foi et la souveraineté royale.
+
+== Gouvernement et structure féodale ==
+Le comté était administré depuis le [[château de Port-Marie]], transformé en résidence comtale et siège du pouvoir local.  Jean Gosselin établit un conseil de notables composé de chevaliers, de clercs et de représentants des colons français.  Le système féodal introduit sur Victoire reposait sur des fiefs ruraux distribués aux colons vétérans et à la petite noblesse, sur des droits seigneuriaux concernant les récoltes, la pêche et les échanges maritimes, et sur une juridiction comtale appliquant la coutume de France adaptée aux réalités locales.  L’Église de Victoire conservait un rôle essentiel dans l’administration, notamment à travers l'[[abbaye de Saint-Lys]].
+
+== Relations avec la Couronne ==
+Le comte de Victoire devait allégeance au roi de France, auquel il versait un tribut symbolique annuel.  En contrepartie, il bénéficiait du droit de lever des troupes pour la défense de l’archipel et d’exercer la justice au nom du souverain.  Cette autonomie relative fit du Comté de Victoire un territoire à mi-chemin entre colonie et principauté.
+
+== Héritage ==
+Le Comté de Victoire demeure une période fondatrice dans l’histoire de l’archipel.  Il introduisit les institutions nobles, les armoiries locales et les premières structures politiques stables.  De nombreuses villes et familles nobles de Victoire tirent encore leurs origines de concessions comtales établies sous Jean Gosselin.
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt; 
+&lt;/div&gt;</text>
+      <sha1>2onx50tzfee2zaxxagfecoc5gs2h462</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Guillaume de Montciel</title>
+    <ns>0</ns>
+    <id>27</id>
+    <revision>
+      <id>193</id>
+      <parentid>192</parentid>
+      <timestamp>2025-10-28T07:29:05Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>193</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="724" sha1="ipkimgfuuwzcr6mmvfwyuu8aw80269z" xml:space="preserve">{{Infobox Biographie|nom='''Guillaume de Montciel'''|
+image=CapitaineGuillaumedeMontciel.png|
+légende=Portrait du Capitaine Guillaume de Montciel  (vers 1335)|
+titre0=Capitaine d'expédition|
+allégeance=[https://fr.wikipedia.org/wiki/Royaume_de_France Royaume de France]|
+titre1=Naissance et décès|
+date de naissance=1305|
+lieu de naissance=[https://fr.wikipedia.org/wiki/Paris Paris], Royaume de France|
+date de décès=1341 ✝ ( 36 ans)|
+lieu de décès=[[Château de Port-Marie]], [[Colonie de Victoire]]|
+sépulture=Cimetière de Port-Marie, Colonie de Victoire|
+titre2=Famille|
+titre3=Dignités et fonctions|
+profession=Capitaine|
+titre4=Divers|
+religion=[https://fr.wikipedia.org/wiki/Catholicisme Catholicisme]}}</text>
+      <sha1>ipkimgfuuwzcr6mmvfwyuu8aw80269z</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Guy Despannot</title>
+    <ns>0</ns>
+    <id>26</id>
+    <revision>
+      <id>191</id>
+      <parentid>190</parentid>
+      <timestamp>2025-10-28T07:12:32Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>191</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3994" sha1="it4tsd4342b1lciz6mvvdwuahbhc0h4" xml:space="preserve">{{Infobox Biographie|nom='''Guy Despannot'''|image=AdminGuyDespannot.png|légende=Portrait de l'Administrateur Guy Despannot  (vers 1350)|titre0=Administrateur Colonial de Victoire|prédécesseur0=Création du titre|successeur0=Fin du titre|règne=1335 – 1352 ✝ (17 ans)|allégeance=[https://fr.wikipedia.org/wiki/Royaume_de_France Royaume de France]|titre1=Naissance et décès|date de naissance=1301|lieu de naissance=[https://fr.wikipedia.org/wiki/Paris Paris], Royaume de France|date de décès=1356 ✝ (55 ans)|lieu de décès=[[Château de Port-Marie]], [[Colonie de Victoire]]|sépulture=Cimetière de Port-Marie, Colonie de Victoire|titre2=Famille|père=Hugues Despannot|mère=Catherine de Vermandois|titre3=Dignités et fonctions|profession=Conseiller royal, Administrateur Colonial|titre4=Divers|religion=[https://fr.wikipedia.org/wiki/Catholicisme Catholicisme]}}
+
+'''Guy Despannot''' (né en 1301 à [https://fr.wikipedia.org/wiki/Paris Paris] – mort en 1356 à [[Port-Marie]]) est un haut fonctionnaire et militaire français, connu comme le premier administrateur colonial de l’[[archipel de Victoire]] de 1335 à 1352.
+
+== Origines et formation ==
+Issu d’une lignée modeste mais éduquée de la bourgeoisie parisienne, Guy Despannot est le fils d’Hugues Despannot, clerc royal, et de Catherine de Vermandois.  
+Il reçoit une formation en droit à l’Université de Paris, avant d’entrer au service de la chancellerie royale.
+
+=== Carrière avant Victoire ===
+Avant 1335, Guy Despannot occupe plusieurs postes dans les services diplomatiques et administratifs de la couronne. Il est conseiller itinérant pour le roi dans les bailliages de l’Ouest, et sert brièvement comme intendant en [https://fr.wikipedia.org/wiki/Saintonge Saintonge].
+
+== Administrateur colonial ==
+En 1335, à la suite d’une [[missive du pape]] [https://fr.wikipedia.org/wiki/Beno%C3%AEt_XII Benoît XII], [https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois Philippe VI] organise une expédition vers une île récemment cartographiée dans le golfe de Gascogne.  
+Guy Despannot est nommé Administrateur Colonial de Victoire, avec rang de gouverneur royal. Il accompagne l’expédition dirigée par le capitaine [[Guillaume de Montciel]].
+
+Sous sa direction :
+* est fondée la ville de [[Port-Marie]] ;
+* les premières structures civiles et militaires sont mises en place ;
+* la [[colonisation de Victoire]] est divisée en districts gérés selon le modèle français ;
+* et l’[[abbaye de Saint-Lys]] est établie en 1338.
+
+=== Politique et réformes ===
+Despannot institue un modèle de gouvernance mixte mêlant structures militaires, fiscales et religieuses. Il nomme les premiers prévôts, introduit un embryon de justice locale et organise l’octroi des premières concessions de terres.  
+Son style de gouvernement est réputé ferme mais méthodique, favorisant l’ordre sur l’expansion rapide.
+
+=== Fin de fonction et succession ===
+En 1352, le roi [[Jean II le Bon]] transforme la colonie en [[Comté de Victoire]], confié au chevalier [[Jean Gosselin]], mettant fin au poste d’administrateur colonial.  
+Guy Despannot conserve un rôle de conseiller au château de Port-Marie jusqu’à sa mort en 1356, à l’âge de 55 ans. Il est inhumé dans le cimetière de la ville qu’il contribua à fonder.
+
+== Héritage ==
+Guy Despannot est considéré comme l’un des fondateurs de l’État victorien. Sa mémoire est honorée par plusieurs institutions locales, notamment une salle du Musée historique de Port-Marie et une rue dans le quartier administratif.
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt;
+&lt;/div&gt;</text>
+      <sha1>it4tsd4342b1lciz6mvvdwuahbhc0h4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Jean Gosselin</title>
+    <ns>0</ns>
+    <id>20</id>
+    <revision>
+      <id>181</id>
+      <parentid>174</parentid>
+      <timestamp>2025-10-28T06:57:55Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>181</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4730" sha1="07ruc8c6tbu0ndf9hbiqthmfd8ho9s7" xml:space="preserve">{{Infobox Biographie|nom='''Jean Gosselin''', dit '''Jean Ier de Victoire'''|image=ComteJeanIer.png|légende=Portrait de Jean Ier de Victoire (vers 1355)|titre0=Comte de Victoire|prédécesseur0=Création du titre|successeur0=[[Jean II de Victoire]]|dynastie=[[Dynastie Gosselin]]|blason=ArmoiriesDynastieGosselin.png|devise=« Par honneur et vaillance »|règne=1352 – 1378 ✝ (26 ans)|allégeance=[https://fr.wikipedia.org/wiki/Royaume_de_France Royaume de France]|titre1=Naissance et décès|date de naissance=1320|lieu de naissance=[https://fr.wikipedia.org/wiki/Amiens Amiens], Royaume de France|date de décès=1378 ✝ (58 ans)|lieu de décès=[[Château de Port-Marie]], [[Comté de Victoire]]|sépulture=[[Abbaye de Saint-Lys]]|titre2=Famille|père=Guillaume Gosselin|mère=Isabeau de Montravel|conjoint=Béatrice de Montclaire|enfants=[[Jean II de Victoire]]
+Jeanne de Victoire
+Charles de Victoire|titre3=Dignités et fonctions|profession=Chevalier, noble|maison=[[Maison de Gosselin]]|titre4=Divers|religion=[https://fr.wikipedia.org/wiki/Catholicisme Catholicisme]|emblème=Armoiries de la [[Dynastie Gosselin]]}}
+
+'''Jean Gosselin''', plus connu sous le nom de '''Jean I&lt;sup&gt;er&lt;/sup&gt; de Victoire''' (né en 1320 à [https://fr.wikipedia.org/wiki/Amiens Amiens] et mort en 1378 au [[Château de Port-Marie]]) est un chevalier et noble français, premier Comte de Victoire et fondateur de la [[Dynastie Gosselin]]. Il est reconnu comme le premier comte du [[Comté de Victoire]], établi par le roi de France [https://fr.wikipedia.org/wiki/Jean_II_le_Bon Jean II le Bon] durant la [https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans Guerre de Cent Ans].
+
+== Biographie ==
+
+=== Jeunesse et origines ===
+Né au sein d’une petite noblesse picarde, Jean Gosselin est le fils de Guillaume Gosselin et d’Isabeau de Montravel. Il grandit à Amiens dans un contexte de tensions militaires entre les [https://fr.wikipedia.org/wiki/Royaume_de_France royaumes de France] et d’[https://fr.wikipedia.org/wiki/Royaume_d%27Angleterre Angleterre]. Son éducation est marquée par la chevalerie et le service du roi de France, valeurs qu’il conservera toute sa vie.
+
+=== Carrière militaire ===
+Dès 1340, Jean Gosselin prend part aux premières campagnes de la Guerre de Cent Ans dans les rangs de la chevalerie royale. Il combat à [https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy Crécy (1346)] et participe à la défense du nord du royaume. Sa bravoure lui vaut d’être remarqué par le roi Jean II le Bon, qui le nomme capitaine du bailliage de Picardie.
+
+=== Fondation du comté de Victoire ===
+En récompense de ses loyaux services, le roi crée en 1352 le Comté de Victoire et nomme Jean Gosselin premier comte sous le nom de Jean I&lt;sup&gt;er&lt;/sup&gt; de Victoire. Le comté englobe les territoires de [[Port-Marie]], [[Saint-Lys]] et [[Fort-d’Ormée]].  Durant son règne, Jean I&lt;sup&gt;er&lt;/sup&gt; entreprend la construction du [[Château de Port-Marie]] et fonde l’[[Abbaye de Saint-Lys]], qui devient le centre spirituel du comté. Il établit également un premier système administratif pour gérer les terres et la population, préfigurant la future organisation du [[Comté de Victoire]].
+
+=== Relations avec la couronne ===
+Fidèle au roi de France, Jean I&lt;sup&gt;er&lt;/sup&gt; soutient activement la politique de centralisation royale et participe à plusieurs assemblées nobiliaires à Paris. Ses relations avec la monarchie restent étroites, bien qu’il doive composer avec les incursions anglaises dans le nord du royaume.
+
+=== Famille ===
+Jean I&lt;sup&gt;er&lt;/sup&gt; épouse en 1348 '''Béatrice de Montclaire''', issue d’une famille noble du comté d’Artois. Le couple a trois enfants :
+
+* '''[[Jean II de Victoire]]''' (1349 - 1412 ✝), successeur du comté.
+* '''Jeanne de Victoire''' (1351 - 1406 ✝), vivra toute sa vie en couvant en tant que nonne.
+* '''Charles de Victoire''' (1353 - 1390 ✝), chevalier et conseiller à la cour.
+
+=== Fin de vie ===
+Jean I&lt;sup&gt;er&lt;/sup&gt; se retire progressivement de la vie militaire après 1370. Il meurt en 1378 au [[Château de Port-Marie]] à l’âge de 58 ans, confiant l’administration du comté à son fils [[Jean II de Victoire]] et est inhumé dans le chœur de l’[[Abbaye de Saint-Lys]], qu’il avait lui-même fondée.
+
+== Héritage ==
+Jean I&lt;sup&gt;er&lt;/sup&gt; de Victoire est considéré comme le fondateur de la [[Dynastie Gosselin]], qui gouvernera le [[Comté de Victoire]] jusqu’en 1378. Son règne marque la transition entre la colonie primitive de Victoire et l’établissement d’une véritable seigneurie féodale.  Son nom reste associé à la devise du comté : « '''Par honneur et vaillance''' », devenue emblématique de la maison Gosselin.</text>
+      <sha1>07ruc8c6tbu0ndf9hbiqthmfd8ho9s7</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Jean II de Victoire</title>
+    <ns>0</ns>
+    <id>24</id>
+    <revision>
+      <id>183</id>
+      <parentid>182</parentid>
+      <timestamp>2025-10-28T07:00:07Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>183</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4684" sha1="c3po5ykbiwws38oyjzxcpnuvpekdpoa" xml:space="preserve">{{Infobox Biographie|nom='''Jean II de Victoire'''|image=ComteJeanII.png|légende=Portrait de Jean II de Victoire (vers 1379)|titre0=Comte de Victoire|prédécesseur0=[[Jean Gosselin|Jean Ier]]|successeur0=[[Jacques Ier de Victoire]]|dynastie=[[Dynastie Gosselin]]|blason=ArmoiriesDynastieGosselin.png|devise=« Par honneur et vaillance »|règne=1378 - 1412 ✝ (34 ans)|allégeance=[https://fr.wikipedia.org/wiki/Royaume_de_France Royaume de France]|titre1=Naissance et décès|date de naissance=1349|lieu de naissance=[[Port-Marie]], [[Comté de Victoire]]|date de décès=1412 ✝ (63 ans)|lieu de décès=[[Château de Port-Marie]], Comté de Victoire|sépulture=[[Abbaye de Saint-Lys]]|titre2=Famille|père=Jean Ier de Victoire|mère=Béatrice de Montclaire|conjoint=Louise de Cerfsaint|enfants=Jacques Ier de Victoire
+Stéphanie de Victoire|titre3=Dignités et fonctions|profession=Comte, Noble|maison=[[Maison de Gosselin]]|titre4=Divers|religion=[https://fr.wikipedia.org/wiki/Catholicisme Catholicisme]|emblème=Armoiries de la [[Dynastie Gosselin]]}}'''Jean II de Victoire''' (né en 1349 à [[Port-Marie]] et mort en 1412 au [[Château de Port-Marie]]) est le deuxième Comte de Victoire de la [[Dynastie Gosselin]]. Fils de [[Jean Gosselin|Jean Ier de Victoire]] et de Béatrice de Montclaire, il règne de 1378 à 1412, période marquée par la reconstruction du comté après la [https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans Guerre de Cent Ans] et le renforcement des institutions mises en place par son père.
+
+== Biographie ==
+
+=== Jeunesse ===
+Jean II naît en 1349 au Château de Port-Marie, dans le jeune [[Comté de Victoire]]. Son enfance est marquée par l’instabilité politique et les conséquences de la guerre opposant le [https://fr.wikipedia.org/wiki/Royaume_de_France Royaume de France] à l’[https://fr.wikipedia.org/wiki/Royaume_d%27Angleterre Angleterre].  Formé très tôt aux armes et à la diplomatie, il reçoit l’enseignement de son père, et apprend à administrer les terres du comté.
+
+=== Accession au pouvoir ===
+À la mort de son père en 1378, Jean II lui succède à l’âge de 29 ans et devient le second comte de Victoire. Son règne s’ouvre dans un contexte difficile : les terres du nord demeurent fragilisées par les pillages, et les villages de la vallée de Saint-Lys sont à reconstruire.  Dès le début de son mandat, il engage une politique de restauration territoriale et fait rebâtir plusieurs fortifications, notamment celles de [[Saint-Lys]].
+
+=== Réformes et gouvernement ===
+Sous son règne, le comté connaît une relative prospérité agricole et artisanale. Les moulins, tanneries et marchés de Port-Marie se développent, tandis que l’[[abbaye de Saint-Lys]] devient un haut lieu de savoir et de copie des manuscrits.
+
+=== Relations avec la couronne ===
+Fidèle au Royaume de France, Jean II soutient les efforts du roi [https://fr.wikipedia.org/wiki/Charles_VI_(roi_de_France) Charles VI] dans la poursuite de la guerre contre les Anglais. Il met à disposition des troupes locales et entretient des relations diplomatiques avec les comtes voisins d’Artois et de Picardie.  En 1390, il reçoit la visite du connétable de France et du prévôt d’Amiens en confirmant son allégeance à la couronne.
+
+=== Vie privée et succession ===
+Jean II épouse en 1373 Louise de Cerfsaint, issue d’une famille noble de la région d’Amiens. Le couple a deux enfants :
+
+* '''[[Jacques Ier de Victoire]]''' (1376 - 1445 ✝), qui lui succède en tant que comte ;
+* '''Stéphanie de Victoire''' (1378 - 1431 ✝), mariée à Guillaume de Rozay, seigneur d’Auxerre.
+
+Jean II meurt en [[1412]] à l’âge de 63 ans au Château de Port-Marie et est inhumé aux côtés de ses parents dans la crypte de l’Abbaye de Saint-Lys.
+
+== Héritage ==
+Jean II de Victoire laisse l’image d’un comte réfléchi, plus pacifique que son père. Son règne est considéré comme une période de stabilité pour la Dynastie Gosselin et une étape clé dans la transition du comté vers une seigneurie structurée.  Il consolida durablement les institutions locales et posa les bases de l’héritage que poursuivra son fils, Jaques Ier de Victoire, considéré comme l’un des plus influents comtes du XVe siècle.&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt;
+&lt;/div&gt;</text>
+      <sha1>c3po5ykbiwws38oyjzxcpnuvpekdpoa</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Portail:Victoire</title>
+    <ns>0</ns>
+    <id>7</id>
+    <revision>
+      <id>166</id>
+      <parentid>164</parentid>
+      <timestamp>2025-10-27T17:17:37Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <origin>166</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5791" sha1="b21xs343gk0ucq8ub7a52xxtey3seau" xml:space="preserve">&lt;div style="text-align:center; background:#f8f9fa; border:1px solid #a2a9b1; border-radius:6px; padding:0.8em; margin-bottom:1em;"&gt;
+[[Fichier:Drapeau_de_la_République_de_Victoire.png|alt=Drapeau de Victoire|50x50px]]  
+&lt;span style="font-size:160%; font-weight:bold;"&gt;Portail de Victoire&lt;/span&gt;  
+[[Fichier:Drapeau_de_la_République_de_Victoire.png|alt=Drapeau de Victoire|50x50px]]
+&lt;/div&gt;
+
+&lt;!-- Présentation --&gt;
+&lt;div style="border:2px solid #1b3b8e; background:#e8eefc; text-align:center; padding:0.5em; border-radius:4px; font-size:125%; font-weight:bold; color:#1b3b8e; margin-top:1em;"&gt;
+Présentation
+&lt;/div&gt;
+
+'''Victoire''', officiellement appelée '''Archipel de Victoire''', est un État insulaire composé d’une île principale et de plusieurs îlots environnants, situé dans le golfe de Gascogne, entre la Bretagne et la Galice espagnole. Son territoire s’étend sur un ensemble d’îles volcaniques et de plateaux côtiers fertiles, bordés par l’océan Atlantique à l’ouest et par de vastes courants marins qui assurent un climat doux et humide.
+
+La République de Victoire est l’un des plus anciens États insulaires de l’Atlantique, issue d’une colonisation française médiévale au XIV&lt;sup&gt;e&lt;/sup&gt; siècle, puis d’une transition vers l’autonomie politique au XIX&lt;sup&gt;e&lt;/sup&gt; siècle. Son organisation institutionnelle repose sur une démocratie parlementaire où le Conseil Citoyen Victorieux occupe une place centrale.
+
+Victoire exerce depuis longtemps une influence symbolique dans l'Atlantique : sa culture mêle traditions celtiques, héritage français et croyances locales. La langue victoroise, issue d’un mélange de français médiéval et de dialectes régionaux français, est la langue insulaire officielle, mais on y recense plus d’une dizaine de langues régionales et insulaires. La gastronomie, les fêtes maritimes et la littérature insulaire constituent des marqueurs forts de l’identité nationale.
+
+L’archipel est souvent qualifié de “cœur battant de l’océan occidental”, en raison de sa diversité culturelle, de sa situation géographique stratégique et de son histoire marquée par les échanges, les migrations et les légendes maritimes.
+
+&lt;!-- Thèmes principaux --&gt;
+&lt;div style="border:2px solid #1b3b8e; background:#e8eefc; text-align:center; padding:0.5em; border-radius:4px; font-size:125%; font-weight:bold; color:#1b3b8e; margin-top:1em;"&gt;
+Thèmes principaux
+&lt;/div&gt;
+
+&lt;!-- Histoire --&gt;
+&lt;div style="border-left:4px solid #6495ed; background:#f0f6ff; padding:0.6em; border-radius:3px; font-size:115%; font-weight:bold; color:#3366cc; margin-top:0.6em;"&gt;
+Histoire de Victoire  
+&lt;div style="font-weight:normal; color:initial; font-size:90%; margin-top:0.4em;"&gt;
+* [[Victoire avant la Colonisation]]  
+* [[Colonisation de Victoire]] (1335)  
+* [[Révolte Victoroise]] (1790)  
+* [[Révolution Victorienne]] (1792)
+* [[Indépendance de Victoire]] (1815)  
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Géographie --&gt;
+&lt;div style="border-left:4px solid #6495ed; background:#f0f6ff; padding:0.6em; border-radius:3px; font-size:115%; font-weight:bold; color:#3366cc; margin-top:0.6em;"&gt;
+Géographie  
+&lt;div style="font-weight:normal; color:initial; font-size:90%; margin-top:0.4em;"&gt;
+* [[Archipel de Victoire]]  
+** [[Île de Sainte-Victoire]]  
+** [[Île de la Petite Victoire]]  
+** [[Île de Prospérité]]  
+** [[Île du Penseur]]  
+** [[Île de Malfaçon]]  
+** [[Île de Bienveillance]]  
+** [[Île de Sureté]]  
+* [[Ville de Victoire]]  
+** [[Port-Marie]]  
+** [[Ardan]]  
+** [[Valcène]]  
+** [[Édrenn]]  
+** [[Rivèle]]  
+** [[Vaudrenne]]  
+** [[Fort-d’Ormée]]  
+** [[Carmeaux-sur-Mer]]  
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Culture --&gt;
+&lt;div style="border-left:4px solid #6495ed; background:#f0f6ff; padding:0.6em; border-radius:3px; font-size:115%; font-weight:bold; color:#3366cc; margin-top:0.6em;"&gt;
+Culture et société  
+&lt;div style="font-weight:normal; color:initial; font-size:90%; margin-top:0.4em;"&gt;
+* [[Langue]]  
+** [https://fr.wikipedia.org/wiki/Ancien_fran%C3%A7ais Ancien Français]  
+** [[Victorois]]  
+* [[Culture]]  
+** [https://fr.wikipedia.org/wiki/Culture_fran%C3%A7aise Culture Française]  
+* [[Religion]]  
+** [https://fr.wikipedia.org/wiki/Catholicisme Catholicisme]  
+* [[Art et littérature]]  
+* [[Économie]]  
+* [[Population]]  
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Gouvernement --&gt;
+&lt;div style="border-left:4px solid #6495ed; background:#f0f6ff; padding:0.6em; border-radius:3px; font-size:115%; font-weight:bold; color:#3366cc; margin-top:0.6em;"&gt;
+Gouvernement et politique  
+&lt;div style="font-weight:normal; color:initial; font-size:90%; margin-top:0.4em;"&gt;
+* [[Colonie de Victoire]] (1335-1352)
+* [[Comté de Victoire]] (1352-1502)
+* [[Duché de Victoire]] (1502-1792)
+* [[République de Victoire]] (1792-1804)
+* [[Restauration du Duché de Victoire]] (1804-1815)
+* [[Seconde République de Victoire]] (1815-18XX)
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Personnalités --&gt;
+&lt;div style="border-left:4px solid #6495ed; background:#f0f6ff; padding:0.6em; border-radius:3px; font-size:115%; font-weight:bold; color:#3366cc; margin-top:0.6em;"&gt;
+Personnalités importantes  
+&lt;div style="font-weight:normal; color:initial; font-size:90%; margin-top:0.4em;"&gt;
+* [[Guillaume de Montciel]] (Capitaine)  
+* [[Guy Despannot]] (Administrateur Colonial)  
+* [[Dynastie Gosselin]]  
+** [[Jean Gosselin]] (I&lt;sup&gt;er&lt;/sup&gt; Comte de Victoire)  
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Pied --&gt;
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;
+[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]] [[Portail:Victoire|Portail de Victoire •]]
+&lt;/span&gt;
+&lt;/div&gt;</text>
+      <sha1>b21xs343gk0ucq8ub7a52xxtey3seau</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Victoire avant la Colonisation</title>
+    <ns>0</ns>
+    <id>8</id>
+    <revision>
+      <id>96</id>
+      <parentid>66</parentid>
+      <timestamp>2025-10-27T10:05:52Z</timestamp>
+      <contributor>
+        <username>Vagadozz</username>
+        <id>3</id>
+      </contributor>
+      <comment>/* Héritage */</comment>
+      <origin>96</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3101" sha1="571kvn71y3eqrjxllu1nzpixbndh4y1" xml:space="preserve">Avant l’arrivée des premiers colons venus du [https://fr.wikipedia.org/wiki/Royaume_de_France royaume de France] en 1335, l’[[Archipel de Victoire|'''Archipel de Victoire''']] formait un territoire isolé, riche en paysages sauvages, en croyances locales et en civilisations anciennes aujourd’hui disparues.  
+Cette ère, souvent appelée « période tribale », reste une période largement mythique, transmise à travers des récits, des fouilles archéologiques et des traditions orales postérieures.
+
+== Géographie et environnement ==
+Durant cette période, l’île principale de Victoire présentait déjà les grands traits qui la caractérisent encore :  
+de hautes falaises battues par les vents, de vastes forêts denses à l’intérieur, et des zones marécageuses au sud.  
+Les côtes étaient alors parsemées de lagunes et d’estuaires, qui servaient de refuge à une faune abondante : phoques, oiseaux marins, et grands cétacés migrateurs.  
+Le climat, plus froid qu’aujourd’hui, favorisait une flore proche de celle des rivages armoricains.
+
+== Premiers habitants ==
+Les traces les plus anciennes d’occupation humaine sur Victoire datent d’environ −2500 avant notre ère.
+Des outils de pierre taillée et des gravures rupestres ont été découverts dans les grottes et sur les falaises.  
+Ces premiers habitants, vivaient de pêche, de cueillette et de chasse au phoque.  
+
+Vers −1000, une seconde vague de peuplement aurait introduit l’agriculture et la poterie.  
+Les vestiges de tertres funéraires et de cercles de pierres, laissent penser à une organisation communautaire et religieuse élaborée.
+
+Des récits pourraient refléter des contacts anciens entre les peuples de Victoire et les populations de la façade atlantique européenne. Aucune preuve directe n’atteste cependant de relations continues avant le XIV&lt;sup&gt;e&lt;/sup&gt; siècle.
+
+== Société et culture ==
+La société précoloniale de Victoire semble avoir été organisée en tribus ou clans indépendants, dirigés par des chefs religieux et guerriers. Les langues locales, aujourd’hui éteintes, sont connues à travers quelques inscriptions.  L’art rupestre et les objets en pierre polie témoignent d’un fort rapport au sacré, à la mer et aux cycles lunaires.
+
+== Héritage ==
+Lorsque l’expédition française dirigée par le capitaine Guillaume de Montciel aborda l’île en 1335, elle trouva un territoire où la nature avait repris le dessus.  
+Les dernières traces des peuples autochtones étaient déjà en ruine.  
+Pour les colons, Victoire apparaissait comme une terre neuve, bien que marquée par un passé mystérieux dont l’empreinte persiste dans la roche.
+&lt;div style="border:1px solid #a2a9b1; background:#f8f9fa; border-radius:4px; padding:0.4em 0; margin:0.6em 0; text-align:center; width:100%; box-sizing:border-box;"&gt;
+&lt;span style="font-size:110%; font-weight:bold;"&gt;[[Fichier:Drapeau_de_la_République_de_Victoire.png|lien=Portail:Victoire|alt=Drapeau de la République de Victoire|45x45px]]  [[Portail:Victoire|Portail de Victoire •]]&lt;/span&gt; 
+&lt;/div&gt;</text>
+      <sha1>571kvn71y3eqrjxllu1nzpixbndh4y1</sha1>
+    </revision>
+  </page>
+</mediawiki>
